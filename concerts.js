@@ -14,10 +14,21 @@ const concerts = [
         date: "2027-01-03",
         day: "3",
         month: "ЯНВАРЯ",
-        title: "ПОХМЕЛЬНИК-3",
+        title: "Похмельник-3",
         city: "ПЕРМЬ",
         venue: "25|17",
         eventLink: "https://vk.ru/hangovermm",
         ticketLink: ""
+    }
+    
+        {
+        date: "2027-01-05",
+        day: "05",
+        month: "ЯНВАРЯ",
+        title: "Джедайский корпоратив",
+        city: "ПЕРМЬ",
+        venue: "СВОБОДА",
+        eventLink: "https://vk.ru/event204551449",
+        ticketLink: "https://iframeab-pre12700.intickets.ru/seance/76048119/"
     }
 ];
