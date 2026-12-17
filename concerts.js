@@ -19,7 +19,7 @@ const concerts = [
         venue: "25|17",
         eventLink: "https://vk.ru/hangovermm",
         ticketLink: ""
-    }
+    },
     
         {
         date: "2027-01-05",
