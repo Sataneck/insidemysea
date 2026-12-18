@@ -18,7 +18,7 @@ const concerts = [
         city: "ПЕРМЬ",
         venue: "25|17",
         eventLink: "https://vk.ru/hangovermm",
-        ticketLink: ""
+        ticketLink: "https://perm.qtickets.events/283507-moemore-pokhmelnik-3"
     },
     
         {
